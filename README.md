@@ -84,12 +84,3 @@ Java project.
 ---
 
 ⭐ *Always learning. Always building. Always improving.*
-
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=leandrocuna-dev&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=leandrocuna-dev&layout=compact&langs_count=8&theme=tokyonight)
